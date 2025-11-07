@@ -1,0 +1,14 @@
+C:\Users\Jessica L\Projects\Student-Grade\bin\Debug\net9.0\Student-Grade.exe
+C:\Users\Jessica L\Projects\Student-Grade\bin\Debug\net9.0\Student-Grade.deps.json
+C:\Users\Jessica L\Projects\Student-Grade\bin\Debug\net9.0\Student-Grade.runtimeconfig.json
+C:\Users\Jessica L\Projects\Student-Grade\bin\Debug\net9.0\Student-Grade.dll
+C:\Users\Jessica L\Projects\Student-Grade\bin\Debug\net9.0\Student-Grade.pdb
+C:\Users\Jessica L\Projects\Student-Grade\obj\Debug\net9.0\Student-Grade.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jessica L\Projects\Student-Grade\obj\Debug\net9.0\Student-Grade.AssemblyInfoInputs.cache
+C:\Users\Jessica L\Projects\Student-Grade\obj\Debug\net9.0\Student-Grade.AssemblyInfo.cs
+C:\Users\Jessica L\Projects\Student-Grade\obj\Debug\net9.0\Student-Grade.csproj.CoreCompileInputs.cache
+C:\Users\Jessica L\Projects\Student-Grade\obj\Debug\net9.0\Student-Grade.dll
+C:\Users\Jessica L\Projects\Student-Grade\obj\Debug\net9.0\refint\Student-Grade.dll
+C:\Users\Jessica L\Projects\Student-Grade\obj\Debug\net9.0\Student-Grade.pdb
+C:\Users\Jessica L\Projects\Student-Grade\obj\Debug\net9.0\Student-Grade.genruntimeconfig.cache
+C:\Users\Jessica L\Projects\Student-Grade\obj\Debug\net9.0\ref\Student-Grade.dll
